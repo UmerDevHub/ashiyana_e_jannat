@@ -1,7 +1,7 @@
 # Ashiyana e Jannat (آشیانہ جنت)
 
 <p align="center">
-  <img src="assets/images/logo_splash.png" width="160" height="160" alt="Ashiyana e Jannat Logo">
+  <img src="assets/images/icon.png" width="160" height="160" alt="Ashiyana e Jannat App Icon">
 </p>
 
 <p align="center">
