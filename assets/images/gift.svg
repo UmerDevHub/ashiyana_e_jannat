@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+  <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#2e8f5b"/>
+    <stop offset="100%" stop-color="#154f2d"/>
+  </linearGradient>
+  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#fff1c5"/>
+    <stop offset="50%" stop-color="#f7d774"/>
+    <stop offset="100%" stop-color="#b58210"/>
+  </linearGradient>
+  <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#c29062"/>
+    <stop offset="100%" stop-color="#613b1b"/>
+  </linearGradient>
+  <linearGradient id="beigeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#FAFAF7"/>
+    <stop offset="100%" stop-color="#EAE5DB"/>
+  </linearGradient>
+
+</defs>
+<circle cx="200" cy="200" r="180" fill="url(#greenGrad)"/>
+<rect x="80" y="200" width="240" height="150" rx="15" fill="url(#woodGrad)"/>
+<rect x="60" y="140" width="280" height="60" rx="10" fill="url(#woodGrad)"/>
+<rect x="170" y="140" width="60" height="210" fill="url(#goldGrad)"/>
+<rect x="60" y="160" width="280" height="20" fill="url(#goldGrad)"/>
+<ellipse cx="140" cy="120" rx="50" ry="30" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="260" cy="120" rx="50" ry="30" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="142" cy="121" rx="48" ry="29" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="258" cy="121" rx="48" ry="29" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="144" cy="122" rx="46" ry="28" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="256" cy="122" rx="46" ry="28" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="146" cy="123" rx="44" ry="27" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="254" cy="123" rx="44" ry="27" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="148" cy="124" rx="42" ry="26" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="252" cy="124" rx="42" ry="26" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="150" cy="125" rx="40" ry="25" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="250" cy="125" rx="40" ry="25" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="152" cy="126" rx="38" ry="24" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="248" cy="126" rx="38" ry="24" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="154" cy="127" rx="36" ry="23" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="246" cy="127" rx="36" ry="23" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="156" cy="128" rx="34" ry="22" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="244" cy="128" rx="34" ry="22" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="158" cy="129" rx="32" ry="21" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="242" cy="129" rx="32" ry="21" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="160" cy="130" rx="30" ry="20" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="240" cy="130" rx="30" ry="20" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="162" cy="131" rx="28" ry="19" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="238" cy="131" rx="28" ry="19" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="164" cy="132" rx="26" ry="18" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="236" cy="132" rx="26" ry="18" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="166" cy="133" rx="24" ry="17" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="234" cy="133" rx="24" ry="17" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<ellipse cx="168" cy="134" rx="22" ry="16" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(-30 140 120)"/>
+<ellipse cx="232" cy="134" rx="22" ry="16" fill="none" stroke="url(#goldGrad)" stroke-width="4" transform="rotate(30 260 120)"/>
+<circle cx="200" cy="140" r="25" fill="url(#goldGrad)"/>
+</svg>

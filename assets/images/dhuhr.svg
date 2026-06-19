@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+  <linearGradient id="dhuhrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#74b9ff"/>
+    <stop offset="100%" stop-color="#0984e3"/>
+  </linearGradient>
+  
+</defs>
+<rect x="5" y="5" width="90" height="90" rx="24" fill="url(#dhuhrGrad)"/>
+
+<circle cx="50" cy="50" r="24" fill="#fdcb6e"/>
+<circle cx="50" cy="50" r="18" fill="#ffeaa7"/>
+
+</svg>

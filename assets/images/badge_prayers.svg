@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs>
+  <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#2e8f5b"/>
+    <stop offset="100%" stop-color="#154f2d"/>
+  </linearGradient>
+  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#fff1c5"/>
+    <stop offset="50%" stop-color="#f7d774"/>
+    <stop offset="100%" stop-color="#b58210"/>
+  </linearGradient>
+  <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#c29062"/>
+    <stop offset="100%" stop-color="#613b1b"/>
+  </linearGradient>
+  <linearGradient id="beigeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#FAFAF7"/>
+    <stop offset="100%" stop-color="#EAE5DB"/>
+  </linearGradient>
+
+</defs><circle cx="50" cy="50" r="45" fill="url(#beigeGrad)"/><path d="M40,80 Q40,40 30,20 Q20,10 40,20 Q50,25 50,40" fill="none" stroke="url(#greenGrad)" stroke-width="8" stroke-linecap="round"/><path d="M60,80 Q60,40 70,20 Q80,10 60,20 Q50,25 50,40" fill="none" stroke="url(#greenGrad)" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="20" r="8" fill="url(#goldGrad)"/></svg>

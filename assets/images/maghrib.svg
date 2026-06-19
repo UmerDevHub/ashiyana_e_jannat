@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+  <linearGradient id="maghribGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#a29bfe"/>
+    <stop offset="100%" stop-color="#6c5ce7"/>
+  </linearGradient>
+  
+</defs>
+<rect x="5" y="5" width="90" height="90" rx="24" fill="url(#maghribGrad)"/>
+
+<circle cx="50" cy="70" r="24" fill="#fdcb6e"/>
+<rect x="10" y="70" width="80" height="25" fill="#2d3436" fill-opacity="0.6"/>
+
+</svg>
